@@ -1,0 +1,89 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Morpion",
+  "language": "Langue",
+  "modeLabel": "Mode",
+  "vsAi": "Contre l’IA",
+  "localDuel": "Duel local",
+  "difficultyLabel": "Difficulté",
+  "easyLabel": "Facile",
+  "mediumLabel": "Intermédiaire",
+  "hardLabel": "Difficile",
+  "gameModeDescription": "Jouez en solo contre une IA adaptative ou défiez un ami sur le même appareil.",
+  "settingsTitle": "Paramètres",
+  "settingsDescription": "Personnalisez votre expérience, suivez les scores et gérez les manches.",
+  "quickActionsLabel": "Gestion des manches",
+  "preferencesLabel": "Préférences",
+  "startingPlayerLabel": "Joueur qui commence",
+  "resetRound": "Rejouer la manche",
+  "newMatch": "Nouvelle partie",
+  "scoreboardTitle": "Score",
+  "currentTurn": "Tour",
+  "playerOne": "Joueur X",
+  "playerTwo": "Joueur O",
+  "humanLabel": "Vous",
+  "aiLabel": "IA",
+  "aiThinking": "IA en réflexion…",
+  "tapToPlay": "Touchez une case pour jouer",
+  "draw": "Égalité",
+  "victoryMessage": "{playerName} gagne !",
+  "@victoryMessage": {
+    "placeholders": {
+      "playerName": {
+        "type": "String"
+      }
+    }
+  },
+  "emptyTile": "Case vide {position}",
+  "@emptyTile": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "tileWithSymbol": "Case {position} avec {symbol}",
+  "@tileWithSymbol": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "symbol": {
+        "type": "String"
+      }
+    }
+  },
+  "errorInvalidIndex": "Case invalide ({index}).",
+  "@errorInvalidIndex": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "errorCellOccupied": "La case {index} est déjà occupée.",
+  "@errorCellOccupied": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "errorBoardFull": "Le plateau est plein.",
+  "errorInvalidMove": "Coup invalide. Réessayez.",
+  "errorUnexpected": "Une erreur est survenue. Réessayez.",
+  "toastRoundReset": "Manche réinitialisée.",
+  "toastNewMatch": "Nouvelle partie lancée.",
+  "toastStarterToggled": "Joueur de départ modifié.",
+  "toastVictory": "{playerName} remporte la manche !",
+  "@toastVictory": {
+    "placeholders": {
+      "playerName": {
+        "type": "String"
+      }
+    }
+  },
+  "toastDraw": "La manche est nulle.",
+  "toastError": "Action impossible."
+}
+

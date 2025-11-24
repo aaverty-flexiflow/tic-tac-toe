@@ -1,0 +1,90 @@
+{
+  "@@locale": "en",
+  "appTitle": "Tic Tac Toe",
+  "language": "Language",
+  "modeLabel": "Mode",
+  "vsAi": "Play vs AI",
+  "localDuel": "Local duel",
+  "difficultyLabel": "Difficulty",
+  "easyLabel": "Easy",
+  "mediumLabel": "Medium",
+  "hardLabel": "Hard",
+  "gameModeDescription": "Play solo against our adaptive AI or challenge a friend on the same device.",
+  "settingsTitle": "Settings",
+  "settingsDescription": "Customize how you play, track scores, and manage rounds.",
+  "quickActionsLabel": "Round management",
+  "preferencesLabel": "Preferences",
+  "startingPlayerLabel": "Starting player",
+  "resetRound": "Reset round",
+  "newMatch": "New match",
+  "scoreboardTitle": "Scoreboard",
+  "currentTurn": "Turn",
+  "playerOne": "Player X",
+  "playerTwo": "Player O",
+  "humanLabel": "You",
+  "aiLabel": "AI",
+  "aiThinking": "AI is thinking...",
+  "tapToPlay": "Tap a tile to play",
+  "draw": "Draw",
+  "victoryMessage": "{playerName} wins!",
+  "@victoryMessage": {
+    "description": "Displayed when a player wins the round.",
+    "placeholders": {
+      "playerName": {
+        "type": "String"
+      }
+    }
+  },
+  "emptyTile": "Empty tile {position}",
+  "@emptyTile": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "tileWithSymbol": "Tile {position} with {symbol}",
+  "@tileWithSymbol": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      },
+      "symbol": {
+        "type": "String"
+      }
+    }
+  },
+  "errorInvalidIndex": "Invalid tile ({index}).",
+  "@errorInvalidIndex": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "errorCellOccupied": "Tile {index} is already taken.",
+  "@errorCellOccupied": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "errorBoardFull": "The board is full.",
+  "errorInvalidMove": "Invalid move. Try again.",
+  "errorUnexpected": "Something went wrong. Please try again.",
+  "toastRoundReset": "Round reset.",
+  "toastNewMatch": "New match started.",
+  "toastStarterToggled": "Starting player changed.",
+  "toastVictory": "{playerName} wins!",
+  "@toastVictory": {
+    "placeholders": {
+      "playerName": {
+        "type": "String"
+      }
+    }
+  },
+  "toastDraw": "It's a draw.",
+  "toastError": "Unable to complete the action."
+}
+
